@@ -1,0 +1,77 @@
+/* estilo.css - só cuida da PÁGINA em volta do jogo.
+   O jogo em si é desenhado dentro do <canvas> pelo jogo.js */
+
+[hidden] { display: none !important; }
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  height: 100%;
+  background: #14202a;
+  overflow: hidden;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+  -webkit-user-select: none;
+  user-select: none;
+  touch-action: manipulation;
+}
+
+#palco {
+  position: relative;
+  /* a tela mantém a proporção 2:1 e cabe em qualquer janela */
+  width: min(100vw, 200vh);
+  aspect-ratio: 2 / 1;
+  box-shadow: 0 0 0 4px #3a3a3a, 0 12px 40px rgba(0, 0, 0, 0.6);
+}
+
+#tela {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: #1f2d36;
+}
+
+/* ---------- Botões de toque ---------- */
+#controles-toque button {
+  font: inherit;
+  font-weight: bold;
+  color: #fff;
+  background: rgba(31, 45, 54, 0.62);
+  border: 3px solid rgba(255, 255, 255, 0.7);
+  border-radius: 16px;
+  touch-action: none;
+}
+#controles-toque button:active { background: rgba(255, 210, 63, 0.85); color: #1f2d36; }
+
+#direcional {
+  position: absolute;
+  left: 2%;
+  bottom: 4%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 6px;
+  width: 24%;
+  max-width: 220px;
+  aspect-ratio: 3 / 2;
+}
+.seta { font-size: clamp(14px, 3vw, 28px); }
+.cima    { grid-column: 2; grid-row: 1; }
+.esquerda{ grid-column: 1; grid-row: 2; }
+.baixo   { grid-column: 2; grid-row: 2; }
+.direita { grid-column: 3; grid-row: 2; }
+
+#extras {
+  position: absolute;
+  right: 2%;
+  bottom: 4%;
+  display: flex;
+  gap: 8px;
+}
+#extras button { width: 52px; height: 52px; font-size: 20px; }

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cocota Cruza a Rua</title>
+  <link rel="stylesheet" href="src/estilo.css">
+</head>
+<body>
+
+  <!-- O "palco": a tela onde o jogo é desenhado (canvas) -->
+  <main id="palco">
+    <canvas id="tela" width="1200" height="600">
+      Seu navegador não suporta o elemento canvas. Tente o Chrome, Edge ou Firefox.
+    </canvas>
+
+    <!-- Botões que só aparecem em celular/tablet -->
+    <div id="controles-toque" hidden>
+      <div id="direcional">
+        <button data-tecla="ArrowUp"    class="seta cima"    aria-label="Para cima">▲</button>
+        <button data-tecla="ArrowLeft"  class="seta esquerda" aria-label="Para a esquerda">◀</button>
+        <button data-tecla="ArrowRight" class="seta direita" aria-label="Para a direita">▶</button>
+        <button data-tecla="ArrowDown"  class="seta baixo"   aria-label="Para baixo">▼</button>
+      </div>
+      <div id="extras">
+        <button id="btn-pausa" aria-label="Pausar">II</button>
+        <button id="btn-som" aria-label="Ligar ou desligar o som">♪</button>
+      </div>
+    </div>
+  </main>
+
+  <noscript>Ative o JavaScript do navegador para jogar.</noscript>
+
+  <!-- 1º os dados (fases e história), 2º a lógica do jogo -->
+  <script src="src/fases.js"></script>
+  <script src="src/jogo.js"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+# Cocota Cruza a Rua não tem dependências.
+# O jogo é HTML + CSS + JavaScript puro e roda em qualquer navegador atual
+# (Chrome, Edge ou Firefox). Basta abrir o index.html.
+# Opcional, só se o navegador bloquear o som ao abrir o arquivo direto:
+#   python -m http.server 8000   (usa apenas a biblioteca padrão do Python)
