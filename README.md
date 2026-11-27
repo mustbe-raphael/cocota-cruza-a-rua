@@ -43,7 +43,8 @@ Alternativa (se o navegador bloquear o som; precisa ter o Python instalado): na 
 
 Dependências: nenhuma (veja `requirements.txt`).
 
-Testado em outro computador: 26/11/2026, Google Chrome
+Testado em outro computador: 26/11/2026, Google Chrome.
+
 ## 4. Controles
 
 | Tecla | Ação |
@@ -88,8 +89,6 @@ O trânsito é gerado sempre com um espaço mínimo entre os veículos, então e
 
 ## 6. Divisão de tarefas
 
-**[CONFIRMAR: ajustem para refletir o que cada um realmente fez]**
-
 | Integrante | Responsabilidade |
 |---|---|
 | Bruno Amorim Rocha | **[PREENCHER]** |
@@ -125,7 +124,7 @@ Inspiração de gênero: *Frogger* (Konami, 1981). Nenhum código ou arte desse 
 
 HTML5, CSS3 e JavaScript puro, com desenho no elemento `<canvas>`. Sem bibliotecas externas.
 
-**Justificativa (não usamos pygame):** o jogo abre com um duplo clique em `index.html`, sem instalar Python, bibliotecas ou depender de internet. Isso facilita testar em outro computador e apresentar. Toda a lógica (laço principal, estados, colisão, regras, pontuação) foi escrita pelo grupo, sem engine.
+**Justificativa (não usamos pygame):** o jogo abre com um duplo clique em `index.html`, sem instalar Python, bibliotecas ou depender de internet. Isso facilita testar em outro computador e apresentar. Toda a lógica (laço principal, estados, colisão, regras, pontuação) foi escrita pelo grupo com apoio de IA (ver item 9), sem engine.
 
 ## 9. Uso de IA
 
@@ -143,6 +142,7 @@ HTML5, CSS3 e JavaScript puro, com desenho no elemento `<canvas>`. Sem bibliotec
 | ![Menu](docs/capturas/01-menu.png) | ![História](docs/capturas/02-historia.png) |
 | ![Partida](docs/capturas/04-partida-fase1.png) | ![Pausa](docs/capturas/05-pausa.png) |
 | ![Tempestade](docs/capturas/06-fase5-tempestade.png) | ![Vitória](docs/capturas/08-vitoria.png) |
+| ![Início de fase](docs/capturas/03-inicio-fase.png) | ![Fim de jogo](docs/capturas/07-fim-de-jogo.png) |
 
 ## 11. Estrutura de pastas
 
