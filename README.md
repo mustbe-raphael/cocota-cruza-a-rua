@@ -10,7 +10,8 @@
 |---|---|
 | Jogo | Cocota Cruza a Rua |
 | Grupo | 23 |
-| Disciplina | Usabilidade, desenvolvimento web, mobile e jogos |
+| Curso | Engenharia de Software |
+| UC | Usabilidade, desenvolvimento web, mobile e jogos |
 | Professores | Fabio Tadeu Doro e Patricia Vitorino Gomes |
 
 **Integrantes:**
@@ -35,7 +36,7 @@ Cocota Cruza a Rua é um jogo 2D de visão superior. O jogador controla a galinh
 **Pré-requisito:** um navegador atual (Chrome, Edge ou Firefox). Não precisa instalar nada nem ter internet.
 
 1. Extraia o `.zip` (botão direito → *Extrair tudo*). **Não abra de dentro do zip.**
-2. Abra a pasta `Cocota-Cruza-a-Rua`.
+2. Abra a pasta extraída (se o zip foi baixado do GitHub, ela se chama `cocota-cruza-a-rua-main`).
 3. Dê duplo clique em `index.html`.
 4. Aperte **ENTER** e jogue.
 
@@ -89,28 +90,28 @@ O trânsito é gerado sempre com um espaço mínimo entre os veículos, então e
 
 ## 6. Divisão de tarefas
 
+Cada integrante é responsável por uma área do projeto e por apresentá-la e explicá-la:
+
 | Integrante | Responsabilidade |
 |---|---|
-| Bruno Amorim Rocha | **[PREENCHER]** |
-| César Paulino da Silva | Ideia, história e visão geral do projeto; coordenação |
-| Diego Targino Calhau | **[PREENCHER]** |
-| Pedro Henrique Porfirio dos Santos | **[PREENCHER]** |
-| Raphael Santos do Nascimento | **[PREENCHER]** |
-| Richard Euzebio de Almeida | **[PREENCHER]** |
-
-Áreas a distribuir: gráficos, som, jogabilidade (regras e código), documentação (README e Word), testes e apresentação.
+| Bruno Amorim Rocha | Jogabilidade: regras, pontuação e fases |
+| César Paulino da Silva | Ideia, história e visão geral do projeto; coordenação e abertura da apresentação |
+| Diego Targino Calhau | Documentação e código (estrutura do programa e entrega); demonstração ao vivo |
+| Pedro Henrique Porfirio dos Santos | Controles, usabilidade e testes |
+| Raphael Santos do Nascimento | Som e material-base; repositório no GitHub |
+| Richard Euzebio de Almeida | Gráficos e efeitos visuais |
 
 ## 7. Créditos
 
-**Material-base (de terceiros):** reunido por Raphael Santos em um projeto anterior. As imagens foram obtidas principalmente por busca no Google, e a origem exata e a licença de cada arquivo não foram identificadas. O material é usado apenas para fins acadêmicos, sem fins comerciais.
+**Material-base (de terceiros):** reunido por Raphael Santos do Nascimento em um projeto anterior. As imagens foram obtidas principalmente por busca na internet, e a origem exata e a licença de cada arquivo não foram identificadas. O material é usado apenas para fins acadêmicos, sem fins comerciais.
 
-| Arquivo | Origem | Autor | Licença |
-|---|---|---|---|
-| `assets/img/estrada.png` | Busca no Google (origem não identificada) | Desconhecido | Desconhecida |
-| `assets/img/carro-*.png` (3 dos 10) | Busca no Google (origem não identificada) | Desconhecido | Desconhecida |
-| `assets/sons/trilha.mp3` | Material antigo (origem não identificada) | Desconhecido | Desconhecida |
-| `assets/sons/colidiu.mp3` | Material antigo (origem não identificada) | Desconhecido | Desconhecida |
-| `assets/sons/pontos.wav` | Material antigo (origem não identificada) | Desconhecido | Desconhecida |
+| Arquivo | Origem | Autor | Link | Licença |
+|---|---|---|---|---|
+| `assets/img/estrada.png` | Busca na internet (origem não identificada) | Desconhecido | Não identificado | Desconhecida |
+| `assets/img/carro-*.png` (3 dos 10) | Busca na internet (origem não identificada) | Desconhecido | Não identificado | Desconhecida |
+| `assets/sons/trilha.mp3` | Material antigo (origem não identificada) | Desconhecido | Não identificado | Desconhecida |
+| `assets/sons/colidiu.mp3` | Material antigo (origem não identificada) | Desconhecido | Não identificado | Desconhecida |
+| `assets/sons/pontos.wav` | Material antigo (origem não identificada) | Desconhecido | Não identificado | Desconhecida |
 
 **Criado pelo grupo para este projeto** (ver item 9 sobre o uso de IA):
 
@@ -124,15 +125,13 @@ Inspiração de gênero: *Frogger* (Konami, 1981). Nenhum código ou arte desse 
 
 HTML5, CSS3 e JavaScript puro, com desenho no elemento `<canvas>`. Sem bibliotecas externas.
 
-**Justificativa (não usamos pygame):** o jogo abre com um duplo clique em `index.html`, sem instalar Python, bibliotecas ou depender de internet. Isso facilita testar em outro computador e apresentar. Toda a lógica (laço principal, estados, colisão, regras, pontuação) foi escrita pelo grupo com apoio de IA (ver item 9), sem engine.
+**Justificativa (não usamos pygame):** o jogo abre com um duplo clique em `index.html`, sem instalar Python, bibliotecas ou depender de internet. Isso facilita testar em outro computador e apresentar. Toda a lógica (laço principal, estados, colisão, regras, pontuação) foi escrita pelo grupo, sem engine, com apoio de IA (ver item 9).
 
 ## 9. Uso de IA
 
-**[CONFIRMAR COM O GRUPO: mantenham apenas o que for verdadeiro e corrijam o que for diferente. O enunciado exige declarar ferramenta, finalidade e arquivos, e que todos saibam explicar tudo.]**
-
 - **Ferramenta:** Claude (Anthropic).
-- **Para quê:** apoio na escrita e organização do código do jogo (incluindo o indicador visual de som desligado); criação das imagens e dos efeitos sonoros novos; redação da documentação (README, documento Word em ABNT, guia do grupo) e dos slides da apresentação.
-- **Arquivos:** `src/jogo.js`, `src/fases.js`, `src/estilo.css`, `index.html`, `assets/img/` (imagens novas), `assets/sons/` (efeitos novos), `README.md`, documento Word e PDFs de apoio.
+- **Para quê:** apoio na escrita e organização do código do jogo (incluindo o indicador visual de som desligado); criação das imagens e dos efeitos sonoros novos; redação da documentação (README, relatório em Word no padrão ABNT, guias de estudo do grupo) e dos slides da apresentação.
+- **Arquivos:** `src/jogo.js`, `src/fases.js`, `src/estilo.css`, `index.html`, `assets/img/` (imagens novas), `assets/sons/` (efeitos novos), `README.md`, relatório em Word e PDFs de apoio.
 - O grupo revisou o código e consegue explicar cada parte; cada integrante estudou a sua parte com material de apoio.
 
 ## 10. Capturas de tela
@@ -140,14 +139,14 @@ HTML5, CSS3 e JavaScript puro, com desenho no elemento `<canvas>`. Sem bibliotec
 | | |
 |---|---|
 | ![Menu](docs/capturas/01-menu.png) | ![História](docs/capturas/02-historia.png) |
-| ![Partida](docs/capturas/04-partida-fase1.png) | ![Pausa](docs/capturas/05-pausa.png) |
-| ![Tempestade](docs/capturas/06-fase5-tempestade.png) | ![Vitória](docs/capturas/08-vitoria.png) |
-| ![Início de fase](docs/capturas/03-inicio-fase.png) | ![Fim de jogo](docs/capturas/07-fim-de-jogo.png) |
+| ![Início de fase](docs/capturas/03-inicio-fase.png) | ![Partida](docs/capturas/04-partida-fase1.png) |
+| ![Pausa](docs/capturas/05-pausa.png) | ![Tempestade](docs/capturas/06-fase5-tempestade.png) |
+| ![Fim de jogo](docs/capturas/07-fim-de-jogo.png) | ![Vitória](docs/capturas/08-vitoria.png) |
 
 ## 11. Estrutura de pastas
 
 ```
-Cocota-Cruza-a-Rua/
+cocota-cruza-a-rua/
 ├── index.html          página que carrega o jogo
 ├── README.md
 ├── requirements.txt    (sem dependências)
